@@ -13,3 +13,6 @@ btn.addEventListener("click", function () {
 function getRandomNumber() {
   return Math.floor(Math.random() * colors.length);
 }
+
+// Edited by Sanyam Sapra
+console.log("GLA 3 by Sanyam Sapra");
